@@ -1,0 +1,228 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اجمل مواليد يونيو  </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+ <div id="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-gif">
+   <img src="assets/mewmew.gif" alt="Loading">
+</div>
+
+        <h2>تحميل هديتك يا اوشا  </h2>
+
+        <div class="loader-bar">
+
+            <span></span>
+
+        </div>
+
+    </div>
+
+</div>
+
+  <audio id="bgMusic" loop>
+    <source src="assets/bg.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button class="music-btn" id="musicBtn" type="button">تشغيل الموسيقى</button>
+  <div class="page-indicator">
+
+    <span class="active"></span>
+
+    <span></span>
+
+    <span></span>
+
+  </div>
+
+
+  <div class="floating-hearts">
+    <span>❤</span>
+    <span>🌹</span>
+    <span>❤</span>
+    <span>🌸</span>
+    <span>❤</span>
+    <span>🌹</span>
+    <span>❤</span>
+    <span>🌸</span>
+    <span>❤</span>
+    <span>🌹</span>
+  </div>
+
+  <div class="balloons left" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <div class="balloons right" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <main class="page">
+    <section class="hero card">
+      <p class="eyebrow">اجمل مواليد يوليو </p>
+     <h1 class="hero-title">
+    <span class="title-top">Happy Birthday</span>
+    <span class="title-bottom">YA OSHAAAAA </span>
+</h1>
+
+      <p class="hero-text">
+        كل سنه وانتي طيبه يا شوشتي
+      </p>
+      <div class="hero-glow"></div>
+<button class="hero-btn" id="heroBtn">
+    صورنا
+</button>
+
+
+    </section>
+
+<section class="card" id="message">
+      <h2>رسالة صغيرة ليكي</h2>
+      <p>
+     يمكن إحنا مبقيناش زي زمان، ويمكن الحياة خدت كل واحد في طريق مختلف، لكن في حاجات عمرها ما بتختفي... الذكريات الحلوة، والضحكة اللي كانت بتهون أصعب الأيام، وكل التفاصيل الصغيرة اللي كانت بتخلّي الأيام أحسن.
+
+النهارده عيد ميلادك، ومكنش ينفع اليوم يعدي من غير ما أقولك كل سنة وانتي بخير.
+
+أتمنى تفضلي دايمًا قوية، مبسوطة، وقريبة من كل حاجة بتحلمي بيها. أتمنى كل مرة تضحكي فيها تكون الضحكة دي من قلبك، وكل خطوة تخطيها تلاقي فيها راحة وسعادة تستحقيها.
+
+يمكن مش هعرف أكون جزء من أيامك الجاية، لكن هفضل ممتن إن كان ليا نصيب أكون جزء من أيام فاتت كانت جميلة.
+
+لو في يوم افتكرتيني، أتمنى يكون افتكار بابتسامة... لأن ده أكتر حاجة أتمنّاها.
+
+كل سنة وانتي طيبة يا أوشا... وربنا يكتبلك سنة مليانة فرحة، وراحة، وحاجات حلوة قد قلبك. ❤️
+       
+      </p>
+    </section>
+
+ <section class="gallery-section card snap-section" id="gallery">
+
+    <div class="memory-header">
+        <span>💖</span>
+        <h2>ذكرياتنا</h2>
+        <p>كل صورة بتحكي لحظة جميلة بينا</p>
+    </div>
+
+    <!-- أول 6 صور -->
+    <div class="gallery-grid">
+
+       <div class="photo-card"><img src="assets/00.jpeg" alt=""></div>
+
+        <div class="photo-card"><img src="assets/03.jpeg" alt=""></div>
+   <div class="photo-card reveal video-card">
+    <video autoplay muted loop playsinline>
+        <source src="assets/10.mp4" type="video/mp4">
+    </video>
+</div>
+
+<div class="photo-card reveal video-card">
+    <video autoplay muted loop playsinline>
+        <source src="assets/4.mp4" type="video/mp4">
+    </video>
+</div>
+        <div class="photo-card"><img src="assets/0000.jpeg" alt=""></div>
+        <div class="photo-card"><img src="assets/06.jpeg" alt=""></div>
+
+    </div>
+
+    <!-- الفيديو -->
+    <div class="video-wrapper">
+
+        <h3 class="video-title">  بحب اليوم دا </h3>
+
+        <video id="memoryVideo" controls poster="assets/poster.jpg">
+            <source src="assets/osha.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+  
+    <div class="gallery-grid">
+        <div class="photo-card"><img src="assets/s1.jpeg" alt=""></div>
+        <div class="photo-card"><img src="assets/s0.jpeg" alt=""></div>
+        <div class="photo-card"><img src="assets/s3.jpeg" alt=""></div>
+
+        <div class="photo-card"><img src="assets/s4.jpeg" alt=""></div>
+        <div class="photo-card"><img src="assets/s11.jpeg" alt=""></div>
+        <div class="photo-card"><img src="assets/s12.jpeg" alt=""></div>
+
+    </div>
+
+</section>
+
+      <section class="letter-section card">
+        <p class="eyebrow">افتحي</p>
+        <h2> الرسالة</h2>
+
+        <div class="envelope-wrap">
+          <button class="envelope" id="openLetter" type="button">
+            <span class="envelope-top"></span>
+            <span class="envelope-paper">
+             Happy Birthday يا اوشا 💖
+            </span>
+          </button>
+        </div>
+
+        <div class="letter-box" id="letterBox">
+          <h3> كل سنة وانتي طيبة يا شوشتيي❤️</h3>
+          <p>
+
+          
+
+يمكن الأيام غيرت حاجات كتير، ويمكن بقينا كل واحد في طريق، لكن ده ميغيرش إن بينا ذكريات وعِشرة عمرها ما كانت قليلة.
+
+النهارده مش بكتب علشان أرجع اللي فات، ولا علشان أفتح باب اتقفل... بكتب بس علشان أقول إنك كنتي جزء جميل من فترة مهمة في حياتي، ولسه بتمنالك كل الخير من قلبي.
+
+أتمنى السنة دي تكون أخف عليكي، وأجمل، وتحققي فيها كل اللي نفسك فيه، وتفضلي دايمًا مبتسمة.
+
+شكرًا على كل لحظة حلوة عشناها، وكل ذكرى هتفضل ليها مكانها.
+
+وكل سنة وانتي بخير... وربنا يكتبلك السعادة في كل خطوة. 🤍
+            <br>
+          </p>
+
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Made BY <MODY class="DEV">MODY</MODY>, just for you</p>
+      </footer>
+  </main>
+
+ <div class="image-modal" id="imageModal">
+
+    <button id="prevImage" class="modal-btn left">❮</button>
+
+    <img id="modalImage" class="modal-image">
+
+    <video id="modalVideo" class="modal-image" controls style="display:none"></video>
+
+    <button id="nextImage" class="modal-btn right">❯</button>
+
+    <div class="image-counter">
+        <span id="currentImage"></span> /
+        <span id="totalImages"></span>
+    </div>
+
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
